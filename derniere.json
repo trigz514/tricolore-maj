@@ -1,11 +1,11 @@
 {
- "version": "1.6.2",
+ "version": "1.6.3",
  "fichiers": [
   {
    "type": "maj",
    "electron": "45.7.0",
    "morceaux": [
-    "1.6.2-maj-0.bin"
+    "1.6.3-maj-0.bin"
    ]
   }
  ]
